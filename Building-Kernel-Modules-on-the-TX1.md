@@ -53,7 +53,7 @@ In order to build 64-bit modules in our 32-bit userspace, we need a cross compil
 Recompiling the Linux kernel module build tools
 -----------------------------------------------
 
-Now that we have a cross compiler available, we may be able to compile code, but building Linux kernel modules requires the usage of two binaries: `modpost` and `fixdep`. These are available in the linux kernel headers directory on the TX1, but they will have been built to run on arm64 (presumably when the full kernel was cross-compiled). We need these two tools to run in the TX1's 32-bit userspace in order to compile kernel modules, so we'll simply rebuild the existing tools.
+Now that we have a cross compiler available, we may be able to compile code, but building Linux kernel modules requires the usage of two binaries: `modpost` and `fixdep`. These are available in the Linux kernel headers directory on the TX1, but they are pre-built to run on arm64 (presumably when the full kernel was cross-compiled). Instead, we need these two tools to run in the TX1's 32-bit userspace in order to compile kernel modules, so we'll simply rebuild the existing tools.
 
  1. Enter the linux headers directory for your current kernel version:
     ```bash
