@@ -87,16 +87,17 @@ Finally, building the module
 ----------------------------
 
 With a `aarch64-linux-*` cross compiler on your path, and 32-bit versions of `fixdep` and `modpost`, building 64-bit kernel modules on the TX1 should now be possible. Test this by creating a simple module (in the following example, ours is contained in `simple_module.c`). A makefile like the following should be able to build it. Note that `/lib/modules/$(shell uname -r)/build` in the following makefile should be a symlink to the `/usr/src/linux-headers-$(uname -r)` directory in which we rebuilt `modpost` and `fixdep`.
-    ```make
-    .PHONY: all clean
-    CROSS_COMPILER_PREFIX := aarch64-linux-
-    obj-m += simple_module.o
 
-    all:
-    	CROSS_COMPILE=$(CROSS_COMPILER_PREFIX) make -C /lib/modules/$(shell uname -r)/build M=$(PWD) modules
+```make
+.PHONY: all clean
+CROSS_COMPILER_PREFIX := aarch64-linux-
+obj-m += simple_module.o
 
-    clean:
-    	CROSS_COMPILE=$(CROSS_COMPILER_PREFIX) make -C /lib/modules/$(shell uname -r)/build M=$(PWD) clean
-    ```
+all:
+	CROSS_COMPILE=$(CROSS_COMPILER_PREFIX) make -C /lib/modules/$(shell uname -r)/build M=$(PWD) modules
+
+clean:
+	CROSS_COMPILE=$(CROSS_COMPILER_PREFIX) make -C /lib/modules/$(shell uname -r)/build M=$(PWD) clean
+```
 
 Finally, test your module using `sudo insmod simple_module.ko` and `sudo rmmod simple_module`.
