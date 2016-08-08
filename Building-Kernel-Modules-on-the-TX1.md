@@ -62,7 +62,7 @@ Now that we have a cross compiler available, we may be able to compile code, but
     cd /usr/src/linux-headers-$(uname -r)
     ```
 
- 2. Enter the directory containing the modpost tool and build modpost using your host architecture. This modifies the binaries that were installed on the system, but we don't need to worry about this breaking anything, because the 64-bit binaries were never able to run in the first place :+1:. I ran the following steps on kernel version 3.10.67; hopefully they won't change too much in the future:
+ 2. Enter the directory containing the `modpost` tool and build `modpost` using your regular host compiler. This needs `sudo` to modify the binaries that were installed on the system, but we don't need to worry about this breaking anything, because the 64-bit binaries weren't able to run in the first place :+1:. I ran the following steps on kernel version 3.10.67; hopefully they won't change too much in the future:
     ```bash
     cd scripts/mod
     sudo su
