@@ -48,7 +48,7 @@ In order to build 64-bit modules in our 32-bit userspace, we need a cross compil
     cd ..
     ```
 
- 5. If everything succeeded, you should see a bunch of aarch64-linux-* executables in the `cross_compiler/install_location/bin` directory. At this point you can delete the directories containing the gcc and binutils sources and build locations (just keep the install directory). Finally, you should add the cross_compiler/install_location/bin directory to your PATH so that the cross compiler is easily accessible later.
+ 5. If everything succeeded, you should see a bunch of `aarch64-linux-*` executables in the `cross_compiler/install_location/bin` directory. At this point you can delete the directories containing the gcc and binutils sources and build locations (just keep the install directory). Finally, you should add the `cross_compiler/install_location/bin` directory to your PATH so that the cross compiler is easily accessible later.
 
 Recompiling the Linux kernel module build tools
 -----------------------------------------------
