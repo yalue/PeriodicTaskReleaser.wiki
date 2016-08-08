@@ -1,7 +1,7 @@
 Building Kernel Modules on the TX1
 ==================================
 
-The TX1 has an incredibly inconvenient system for kernel developers, where its kernel components use the ARM64 ISA, but the userspace is all ARM32. Apart from nuisances such as not being able to use `uname -a` to get the correct userspace architecture, this means that kernel modules need to be cross-compiled. These instructions are how to cross-compile kernel modules on the TX1, without needing to develop on a separate computer.
+The TX1 has an incredibly inconvenient system for kernel developers, where its kernel components use the ARM64 ISA, but the userspace uses ARM32. Apart from nuisances such as not being able to use `uname -a` to get the correct userspace architecture, this means that kernel modules need to be cross-compiled. These instructions are how to cross-compile kernel modules on the TX1, without needing to develop on a separate computer.
 
 Building an ARM64 GCC Cross-compiler
 ------------------------------------
