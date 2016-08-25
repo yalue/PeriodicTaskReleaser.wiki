@@ -1,3 +1,8 @@
+Note: Somewhat Obsolete Information
+===================================
+
+The TX1 now supports an ARM64 userspace, and has a 64-bit rootfs available ([Linux for Tegra 24.1](https://developer.nvidia.com/embedded/linux-tegra)). This should be able to build kernel modules in the expected method. The following information applies to older versions.
+
 Building Kernel Modules on the TX1
 ==================================
 
